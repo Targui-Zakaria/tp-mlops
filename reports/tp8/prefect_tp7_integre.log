@@ -1,0 +1,27 @@
+python.exe : 16:17:38.315 | INFO    | Flow run 'lurking-mouse' - Beginning flow run 'lurking-mouse' for flow
+'reentrainement-fraude'
+Au caractère Ligne:11 : 1
++ & .venv/Scripts/python.exe flow_mlops.py *> reports/tp8/prefect_tp7_i ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (16:17:38.315 | ...inement-fraude':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+16:17:38.327 | INFO    | Flow run 'lurking-mouse' - View at
+http://127.0.0.1:4200/runs/flow-run/426b7d91-641d-4dda-93ba-d95c7a0a4f30
+16:17:46.442 | INFO    | Task run 'rejouer_pipeline-f03' - 'data\transactions.csv.dvc' didn't change, skipping
+Stage 'preparer' didn't change, skipping
+Stage 'entrainer' didn't change, skipping
+Stage 'evaluer' didn't change, skipping
+Data and pipelines are up to date.
+16:17:46.442 | INFO    | Task run 'rejouer_pipeline-f03' - Finished in state Completed()
+16:17:46.452 | INFO    | Task run 'lire_metriques-ac7' - Finished in state Completed()
+16:17:46.457 | INFO    | Task run 'valider-159' - F1 0.8636 >= 0.82 : modele accepte
+16:17:46.458 | INFO    | Task run 'valider-159' - Finished in state Completed()
+16:17:47.212 | INFO    | Task run 'expliquer-1b6' - Finished in state Completed()
+16:17:47.219 | INFO    | Task run 'controler-1c4' - importances : montant 0.586, freq_24h 0.283, anciennete 0.264,
+nuit 0.194
+16:17:47.219 | INFO    | Task run 'controler-1c4' - explications plausibles : montant en tete (44%)
+16:17:47.219 | INFO    | Task run 'controler-1c4' - Finished in state Completed()
+16:17:47.227 | INFO    | Task run 'notifier-b43' - NOTIFICATION equipe : nouveau modele F1=0.8636
+16:17:47.230 | INFO    | Task run 'notifier-b43' - Finished in state Completed()
+16:17:47.568 | INFO    | Flow run 'lurking-mouse' - Finished in state Completed()

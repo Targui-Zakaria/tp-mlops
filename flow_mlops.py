@@ -7,6 +7,7 @@ from pathlib import Path
 
 import yaml
 from prefect import flow, get_run_logger, task
+from src.flow_xai import controler, expliquer
 
 ROOT = Path(__file__).resolve().parent
 
@@ -52,6 +53,7 @@ def reentrainement():
     rejouer_pipeline()
     metriques = lire_metriques()
     valider(metriques)
+    controler(expliquer(ROOT / "models/model.pkl", ROOT / "data/transactions.csv"))
     notifier(metriques)
 
 

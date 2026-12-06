@@ -1,0 +1,14 @@
+python.exe : 2026/12/06 16:19:52 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at
+C:\Users\user\tp-mlops\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before
+writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+Au caractère Ligne:5 : 2
++  & .venv/Scripts/python.exe "src/$name.py" *> "reports/tp8/$name.log"
++  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026/12/06 16:1...o silence this.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+2026/12/06 16:19:52 INFO mlflow.tracking.fluent: Experiment with name 'tp8-explicabilite' does not exist. Creating a
+new experiment.
+🏃 View run xai-foret-v1 at: http://127.0.0.1:5000/#/experiments/10/runs/e19ac6ffec4e4e528f7c27e06237c7e6
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/10
+explications et fiche modele journalisees

@@ -1,0 +1,4 @@
+situation reelle       : P = 0.89
+meme paiement de jour  : P = 0.098
+montant <= 530 MAD     : P = 0.415
+anciennete >= 92 mois  : P = 0.397

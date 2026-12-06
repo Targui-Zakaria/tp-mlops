@@ -1,0 +1,94 @@
+Warning: if you don't want to start local H2O server, then use of `h2o.connect()` is preferred.
+Checking whether there is an H2O instance running at http://127.0.0.1:54321. connected.
+Warning: Your H2O cluster version is (3 months and 25 days) old.  There may be a newer version available.
+Please download and install the latest version from: https://h2o-release.s3.amazonaws.com/h2o/latest_stable.html
+--------------------------  -----------------------------
+H2O_cluster_uptime:         12 mins 47 secs
+H2O_cluster_timezone:       Africa/Casablanca
+H2O_data_parsing_timezone:  UTC
+H2O_cluster_version:        3.46.0.12
+H2O_cluster_version_age:    3 months and 25 days
+H2O_cluster_name:           user
+H2O_cluster_total_nodes:    1
+H2O_cluster_free_memory:    1.980 Gb
+H2O_cluster_total_cores:    32
+H2O_cluster_allowed_cores:  2
+H2O_cluster_status:         locked, healthy
+H2O_connection_url:         http://127.0.0.1:54321
+H2O_connection_proxy:       {"http": null, "https": null}
+H2O_internal_security:      False
+Python_version:             3.12.10 final
+H2O_telemetry_server:       disabled
+H2O_telemetry_client:       disabled
+--------------------------  -----------------------------
+
++------------------------------------------------------------------+
+| You are running the community edition of H2O-3 OSS.              |
+|                                                                  |
+| For commercial use, H2O-3 Secure is now recommended.             |
+| This includes production support, CVE fixes, multi-node scaling, |
+| model artifact extraction, and more.                             |
+| See h2o.ai/h2o-3/oss-vs-secure for additional details.           |
+| Contact enterprise@h2o.ai to upgrade.                            |
++------------------------------------------------------------------+
+Parse progress: |████████████████████████████████████████████████████████████████| (done) 100%
+Parse progress: |████████████████████████████████████████████████████████████████| (done) 100%
+AutoML progress: |
+16:16:55.440: AutoML: XGBoost is not available; skipping it.
+
+███████████████████████████████████████████████████████████████| (done) 100%
+XGBoost indisponible sur ce serveur H2O. Explication du meilleur GBM.
+python.exe : C:\Users\user\tp-mlops\.venv\Lib\site-packages\h2o\frame.py:1983: H2ODependencyWarning: Converting H2O
+frame to pandas dataframe using single-thread.  For faster conversion using multi-thread, install polars and pyarrow
+and use it as pandas_df = h2o_df.as_data_frame(use_multi_thread=True)
+Au caractère Ligne:6 : 1
++ & .venv/Scripts/python.exe src/h2o_xai.py *> reports/tp8/h2o_xai.log
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\t...ti_thread=True):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+  warnings.warn("Converting H2O frame to pandas dataframe using single-thread.  For faster conversion using"
+                                               model_id      auc  logloss    aucpr  mean_per_class_error     rmse      mse
+   StackedEnsemble_AllModels_1_AutoML_1_20261206_161655 0.986956 0.092770 0.913416              0.081941 0.168572 0.028416
+StackedEnsemble_BestOfFamily_1_AutoML_1_20261206_161655 0.986729 0.093171 0.913260              0.091556 0.169295 0.028661
+                         GBM_1_AutoML_1_20261206_161655 0.985608 0.098493 0.908335              0.100471 0.173585 0.030132
+            GBM_grid_1_AutoML_1_20261206_161655_model_1 0.985132 0.103889 0.901619              0.094765 0.176285 0.031077
+            GBM_grid_1_AutoML_1_20261206_161655_model_2 0.984455 0.104019 0.901031              0.083105 0.177996 0.031683
+                         GBM_5_AutoML_1_20261206_161655 0.982575 0.110330 0.889326              0.085463 0.184147 0.033910
+                         GBM_2_AutoML_1_20261206_161655 0.982414 0.110291 0.887127              0.113747 0.184881 0.034181
+                         GBM_3_AutoML_1_20261206_161655 0.981199 0.114474 0.879120              0.108698 0.188582 0.035563
+                         GBM_4_AutoML_1_20261206_161655 0.980609 0.114834 0.882705              0.118204 0.187442 0.035135
+                         GLM_1_AutoML_1_20261206_161655 0.978213 0.126460 0.845166              0.111810 0.195463 0.038206
+                         XRT_1_AutoML_1_20261206_161655 0.977619 0.123987 0.862812              0.110152 0.192309 0.036983
+                         DRF_1_AutoML_1_20261206_161655 0.976782 0.162971 0.878640              0.101936 0.182164 0.033184
+modele explique : GBM_1_AutoML_1_20261206_161655
+  variable  scaled_importance
+   montant              1.000
+  freq_24h              0.399
+anciennete              0.340
+      nuit              0.279
+Parse progress: |████████████████████████████████████████████████████████████████| (done) 100%
+C:\Users\user\tp-mlops\.venv\Lib\site-packages\h2o\frame.py:1983: H2ODependencyWarning: Converting H2O frame to pandas
+dataframe using single-thread.  For faster conversion using multi-thread, install polars and pyarrow and use it as
+pandas_df = h2o_df.as_data_frame(use_multi_thread=True)
+
+  warnings.warn("Converting H2O frame to pandas dataframe using single-thread.  For faster conversion using"
+C:\Users\user\tp-mlops\.venv\Lib\site-packages\h2o\frame.py:1983: H2ODependencyWarning: Converting H2O frame to pandas
+dataframe using single-thread.  For faster conversion using multi-thread, install polars and pyarrow and use it as
+pandas_df = h2o_df.as_data_frame(use_multi_thread=True)
+
+  warnings.warn("Converting H2O frame to pandas dataframe using single-thread.  For faster conversion using"
+contributions progress: |████████████████████████████████████████████████████████| (done) 100%
+Mme Benali (log-cote) : {'montant': 4.407, 'anciennete': 1.327, 'freq_24h': -0.128, 'nuit': 3.648, 'BiasTerm': -5.846}
+gbm prediction progress: |███████████████████████████████████████████████████████| (done) 100%
+log-cote = 3.406900, sigmoid = 0.967919, P(fraude) = 0.967919
+C:\Users\user\tp-mlops\.venv\Lib\site-packages\h2o\frame.py:1983: H2ODependencyWarning: Converting H2O frame to pandas
+dataframe using single-thread.  For faster conversion using multi-thread, install polars and pyarrow and use it as
+pandas_df = h2o_df.as_data_frame(use_multi_thread=True)
+
+  warnings.warn("Converting H2O frame to pandas dataframe using single-thread.  For faster conversion using"
+contributions progress: |████████████████████████████████████████████████████████| (done) 100%
+graphique ecrit
+Closing connection _sid_871a at exit
+H2O session _sid_871a closed.

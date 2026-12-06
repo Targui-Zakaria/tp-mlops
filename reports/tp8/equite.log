@@ -1,0 +1,6 @@
+        taux_alerte  fausses_alertes  rappel
+groupe
+A            0.0783           0.0108  0.8462
+B            0.1506           0.0213  0.8551
+taux reel de fraude : {'A': 0.0807, 'B': 0.1551}
+ecart entre groupes : {'taux_alerte': 0.0723, 'fausses_alertes': 0.0105, 'rappel': 0.0089}

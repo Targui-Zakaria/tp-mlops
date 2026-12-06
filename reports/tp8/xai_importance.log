@@ -1,0 +1,6 @@
+P(fraude) Mme Benali : 0.8899
+            MDI (foret)  permutation  ecart-type
+montant           0.480        0.591       0.032
+freq_24h          0.191        0.265       0.022
+anciennete        0.236        0.263       0.029
+nuit              0.093        0.193       0.016

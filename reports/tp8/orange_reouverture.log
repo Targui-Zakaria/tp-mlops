@@ -1,0 +1,13 @@
+python.exe : Creating a default category 'Transform'.
+Au caractère Ligne:36 : 6
++ '@ | & 'C:/Users/user/orange-env/Scripts/python.exe' - *> reports/tp8 ...
++      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Creating a default category 'Transform'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Creating a default category 'Unspecified'.
+Creating a default category 'Data'.
+C:\Users\user\orange-env\Lib\site-packages\orangewidget\gui.py:2070: UserWarning: decorate OWRandomForest.apply with
+@gui.deferred and then explicitly call apply.now or apply.deferred.
+  warnings.warn(
+Workflow rouvert et execute avec 8 widgets, 11 connexions, classe 1 et AUC.

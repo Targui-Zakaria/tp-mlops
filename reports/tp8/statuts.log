@@ -1,0 +1,18 @@
+xai_importance exit=0
+xai_pdp exit=0
+xai_local exit=0
+xai_global exit=0
+xai_lime exit=0
+contrefactuel exit=0
+fuite exit=0
+lisibles exit=0
+ebm_monotonie exit=0
+equite exit=0
+prefect_accepte exit=0
+h2o_xai exit=0
+prefect_refuse exit=1 attendu=1
+prefect_tp7_integre exit=0
+orange exit=0
+journaliser exit=0
+orange_captures exit=0
+orange_reouverture exit=0

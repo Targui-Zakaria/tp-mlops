@@ -1,0 +1,6 @@
+EBM            F1 = 0.8538
+Mme Benali     : {'montant': 5.68, 'anciennete': 1.74, 'freq_24h': 0.04, 'nuit': 4.36} + constante -7.71 -> P = 0.984
+boosting sans contrainte  F1 = 0.8390
+boosting avec contrainte  F1 = 0.8527
+substitut prof. 3 : accord 92.1%, accord sur les fraudes de la foret 56.9%
+substitut prof. 5 : accord 95.4%, accord sur les fraudes de la foret 74.6%

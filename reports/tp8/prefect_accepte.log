@@ -1,0 +1,16 @@
+python.exe : 16:17:28.074 | INFO    | Flow run 'mega-badger' - Beginning flow run 'mega-badger' for flow
+'controle-explicabilite'
+Au caractère Ligne:7 : 1
++ & .venv/Scripts/python.exe src/flow_xai.py *> reports/tp8/prefect_acc ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (16:17:28.074 | ...-explicabilite':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+16:17:28.103 | INFO    | Flow run 'mega-badger' - View at
+http://127.0.0.1:4200/runs/flow-run/4643d7ee-cebf-4c7d-9f44-98424f4d58d6
+16:17:29.333 | INFO    | Task run 'expliquer-148' - Finished in state Completed()
+16:17:29.340 | INFO    | Task run 'controler-714' - importances : montant 0.586, freq_24h 0.283, anciennete 0.264,
+nuit 0.194
+16:17:29.343 | INFO    | Task run 'controler-714' - explications plausibles : montant en tete (44%)
+16:17:29.345 | INFO    | Task run 'controler-714' - Finished in state Completed()
+16:17:30.345 | INFO    | Flow run 'mega-badger' - Finished in state Completed()

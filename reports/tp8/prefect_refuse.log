@@ -1,0 +1,127 @@
+python.exe : 16:17:33.864 | INFO    | Flow run 'polite-nuthatch' - Beginning flow run 'polite-nuthatch' for flow
+'controle-explicabilite'
+Au caractère Ligne:9 : 1
++ & .venv/Scripts/python.exe src/flow_xai.py models/model_fuite.pkl dat ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (16:17:33.864 | ...-explicabilite':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+16:17:33.870 | INFO    | Flow run 'polite-nuthatch' - View at
+http://127.0.0.1:4200/runs/flow-run/7f6972c2-1373-4e26-a229-9e5ee5d19888
+16:17:34.744 | INFO    | Task run 'expliquer-896' - Finished in state Completed()
+16:17:34.748 | INFO    | Task run 'controler-805' - importances : statut_enquete 0.754, montant 0.285, nuit 0.056,
+anciennete 0.046, freq_24h 0.045
+16:17:34.748 | ERROR   | Task run 'controler-805' - Task run failed with exception: ValueError("variables non
+autorisees : ['statut_enquete']")
+Traceback (most recent call last):
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1030, in run_context
+    yield self
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1699, in run_task_sync
+    engine.call_task_fn(txn)
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1047, in call_task_fn
+    result = call_with_parameters(self.task.fn, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in
+call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\src\flow_xai.py", line 20, in controler
+    raise ValueError(f'variables non autorisees : {sorted(interdites)}')
+ValueError: variables non autorisees : ['statut_enquete']
+16:17:34.754 | ERROR   | Task run 'controler-805' - Finished in state Failed("Task run encountered an exception
+ValueError: variables non autorisees : ['statut_enquete']")
+16:17:35.060 | ERROR   | Flow run 'polite-nuthatch' - Encountered exception during execution: ValueError("variables
+non autorisees : ['statut_enquete']")
+Traceback (most recent call last):
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\flow_engine.py", line 1330, in run_context
+    yield self
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\flow_engine.py", line 2111, in run_flow_sync
+    engine.call_flow_fn()
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\flow_engine.py", line 1350, in call_flow_fn
+    result = call_with_parameters(self.flow.fn, self.parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in
+call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\src\flow_xai.py", line 30, in controle
+    controler(expliquer(modele, donnees))
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\tasks.py", line 1240, in __call__
+    return run_task(
+           ^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1932, in run_task
+    return run_task_sync(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1702, in run_task_sync
+    return engine.state if return_type == "state" else engine.result()
+                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 622, in result
+    raise self._raised
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1030, in run_context
+    yield self
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1699, in run_task_sync
+    engine.call_task_fn(txn)
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1047, in call_task_fn
+    result = call_with_parameters(self.task.fn, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in
+call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\src\flow_xai.py", line 20, in controler
+    raise ValueError(f'variables non autorisees : {sorted(interdites)}')
+ValueError: variables non autorisees : ['statut_enquete']
+16:17:35.136 | INFO    | Flow run 'polite-nuthatch' - Finished in state Failed("Flow run encountered an exception:
+ValueError: variables non autorisees : ['statut_enquete']")
+Traceback (most recent call last):
+  File "C:\Users\user\tp-mlops\src\flow_xai.py", line 32, in <module>
+    controle(*sys.argv[1:])
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\flows.py", line 1887, in __call__
+    return run_flow(
+           ^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\flow_engine.py", line 2268, in run_flow
+    ret_val = run_flow_sync(**kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\flow_engine.py", line 2113, in run_flow_sync
+    return engine.state if return_type == "state" else engine.result()
+                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\flow_engine.py", line 788, in result
+    raise self._raised
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\flow_engine.py", line 1330, in run_context
+    yield self
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\flow_engine.py", line 2111, in run_flow_sync
+    engine.call_flow_fn()
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\flow_engine.py", line 1350, in call_flow_fn
+    result = call_with_parameters(self.flow.fn, self.parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in
+call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\src\flow_xai.py", line 30, in controle
+    controler(expliquer(modele, donnees))
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\tasks.py", line 1240, in __call__
+    return run_task(
+           ^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1932, in run_task
+    return run_task_sync(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1702, in run_task_sync
+    return engine.state if return_type == "state" else engine.result()
+                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 622, in result
+    raise self._raised
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1030, in run_context
+    yield self
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1699, in run_task_sync
+    engine.call_task_fn(txn)
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\task_engine.py", line 1047, in call_task_fn
+    result = call_with_parameters(self.task.fn, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in
+call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\tp-mlops\src\flow_xai.py", line 20, in controler
+    raise ValueError(f'variables non autorisees : {sorted(interdites)}')
+ValueError: variables non autorisees : ['statut_enquete']

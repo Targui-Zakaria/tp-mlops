@@ -1,0 +1,13 @@
+regles : ['montant > 1007.36', 'nuit > 0.00', '29.00 < anciennete <= 60.00', '3.00 < freq_24h <= 4.00']
+--- 500 voisins      montant    nuit   anciennete  freq_24h
+graine 0         +0.459   +0.244   -0.007     -0.035
+graine 1         +0.499   +0.245   +0.060     -0.018
+graine 2         +0.406   +0.208   +0.002     -0.021
+graine 3         +0.384   +0.192   +0.015     -0.028
+graine 4         +0.479   +0.189   -0.005     -0.035
+--- 2000 voisins      montant    nuit   anciennete  freq_24h
+graine 0         +0.483   +0.182   +0.026     +0.001
+graine 1         +0.429   +0.236   +0.032     -0.037
+graine 2         +0.440   +0.180   +0.025     +0.012
+graine 3         +0.455   +0.205   +0.020     -0.016
+graine 4         +0.455   +0.228   +0.034     -0.003
